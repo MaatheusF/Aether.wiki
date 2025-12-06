@@ -77,9 +77,14 @@ Carregamento, parsing e validação de configs.
 
 ## `core/diagnostics/`
 
-Ferramentas de saúde do sistema:
-
-* watchdog
+* Ferramentas de saúde do sistema:
+* monitoramento de threads
+* watchdog interno
+* coletor de métricas
+* dump de memória leve (stacktrace)
+* status de adapters
+* health checks dos módulos
+* profiling de performance
 * perf
 * thread monitor
 * event inspector
@@ -147,6 +152,13 @@ Segurança geral:
 * chaves
 * verificação de integridade
 * anti-spoofing
+* autenticação de módulos
+* assinatura digital de firmware
+* validação de handshake
+* chaves públicas/privadas (com gerenciamento seguro)
+* funções de hashing e HMAC
+* anti-replay, anti-spoofing
+* controle de permissões internas
 
 ## `core/storage/`
 
