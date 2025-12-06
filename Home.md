@@ -29,15 +29,17 @@ AETHER/
 │   └── CMakeLists.txt
 │
 ├── modules/
+│   ├── poseidon
 │   └── (subrepos de módulos)
 │
 ├── protocols/
+│   ├── protocol_tcp
 │   └── (subrepos de protocolos)
 │
 ├── apps/
 │   ├── aetherd/
 │   ├── cli/
-│   └── dashboard/
+│   └── webapp/
 │
 ├── tests/
 │
